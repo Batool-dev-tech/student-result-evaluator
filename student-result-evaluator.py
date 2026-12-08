@@ -8,7 +8,7 @@ print("Full Name : ", full_name)
 print("NOTE : The Roll Number should be of 7 numbers.")
 roll_num = input("Roll Number : ")
 
-if len(roll_num) == 7:
+if (len(roll_num) == 7) and (roll_num.isdigit()):
     city = input("City : ").capitalize()
     student_id = city.upper()[0:3] + roll_num[4:]
     print("Student ID : ", student_id)
