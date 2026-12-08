@@ -14,7 +14,8 @@ if (len(roll_num) == 7) and (roll_num.isdigit()):
     print("Student ID : ", student_id)
 
     marks = []
-    print("Marks should be from 0-100 and Negative marks are not accepted")
+    print("Marks should be from 0-100")
+    print("Negative marks are not accepted")
     marks.append(float(input("Mathematics : ")))
     marks.append(float(input("English : ")))
     marks.append(float(input("Science : ")))
