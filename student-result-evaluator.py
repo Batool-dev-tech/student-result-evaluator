@@ -14,18 +14,6 @@ if (len(roll_num) == 7) and (roll_num.isdigit()):
     print("Student ID : ", student_id)
 
     marks = []
-    for subject in subject_names:
-            while True:
-                try:
-                    mark = float(input(f"{subject}: "))
-
-                    if 0 <= mark <= 100:
-                        marks.append(mark)
-                        break
-                    else:
-                        print("Invalid Mark - Enter a number from 0 to 100")
-                except ValueError:
-                    print("Invalid Mark - Enter a number")
     marks.append(float(input("Mathematics : ")))
     marks.append(float(input("English : ")))
     marks.append(float(input("Science : ")))
